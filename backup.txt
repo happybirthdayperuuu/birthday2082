@@ -1,0 +1,1305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>❤️Happy Birthday Peruuu❤️</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(
+          to bottom,
+          #ffe5b4 0%,
+          #ffdab9 20%,
+          #87ceeb 40%,
+          #98d8e8 60%,
+          #dda0dd 80%,
+          #4a4a6a 100%
+        );
+        min-height: 100vh;
+        padding: 0;
+        position: relative;
+        overflow-x: hidden;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px 20px;
+        position: relative;
+      }
+
+      .header {
+        text-align: center;
+        margin-bottom: 80px;
+        animation: fadeInDown 1s ease-out;
+      }
+
+      @keyframes fadeInDown {
+        from {
+          opacity: 0;
+          transform: translateY(-30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .header h1 {
+        font-size: 3.5em;
+        color: #fff;
+        text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+        margin-bottom: 15px;
+      }
+
+      .header p {
+        font-size: 1.4em;
+        color: #fff;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+      }
+
+      .timeline {
+        position: relative;
+        padding: 60px 0;
+      }
+
+      .timeline-axis {
+        position: absolute;
+        left: 50%;
+        top: 0;
+        bottom: 0;
+        width: 6px;
+        background: linear-gradient(
+          to bottom,
+          rgba(255, 255, 255, 0.3) 0%,
+          rgba(255, 255, 255, 0.5) 50%,
+          rgba(255, 255, 255, 0.7) 100%
+        );
+        transform: translateX(-50%);
+        border-radius: 3px;
+        box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+      }
+
+      .memory {
+        position: relative;
+        margin-bottom: 120px;
+        display: flex;
+        align-items: center;
+        animation: fadeInScale 0.8s ease-out backwards;
+      }
+
+      @keyframes fadeInScale {
+        from {
+          opacity: 0;
+          transform: scale(0.8);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      .memory:nth-child(1) {
+        animation-delay: 0.2s;
+      }
+      .memory:nth-child(2) {
+        animation-delay: 0.4s;
+      }
+      .memory:nth-child(3) {
+        animation-delay: 0.6s;
+      }
+      .memory:nth-child(4) {
+        animation-delay: 0.8s;
+      }
+      .memory:nth-child(5) {
+        animation-delay: 1s;
+      }
+      .memory:nth-child(6) {
+        animation-delay: 1.2s;
+      }
+      .memory:nth-child(7) {
+        animation-delay: 1.4s;
+      }
+      .memory:nth-child(8) {
+        animation-delay: 1.6s;
+      }
+
+      .memory.left {
+        flex-direction: row;
+      }
+
+      .memory.right {
+        flex-direction: row-reverse;
+      }
+
+      .character-container {
+        width: 45%;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .memory.left .character-container {
+        justify-content: flex-end;
+        flex-direction: row;
+      }
+
+      .memory.right .character-container {
+        justify-content: flex-start;
+        flex-direction: row-reverse;
+      }
+
+      .character {
+        text-align: center;
+        animation: bounce 2s infinite ease-in-out;
+      }
+
+      @keyframes bounce {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+
+      .character-avatar {
+        font-size: 4em;
+        margin-bottom: 5px;
+        filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+      }
+
+      .character-name {
+        font-weight: bold;
+        font-size: 1.1em;
+        color: white;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+      }
+
+      .speech-bubble {
+        background: white;
+        padding: 25px 30px;
+        border-radius: 25px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        max-width: 400px;
+        position: relative;
+        transition: transform 0.3s ease;
+      }
+
+      .speech-bubble:hover {
+        transform: scale(1.05);
+      }
+
+      .memory.left .speech-bubble {
+        border-bottom-right-radius: 5px;
+      }
+
+      .memory.right .speech-bubble {
+        border-bottom-left-radius: 5px;
+      }
+
+      .memory.left .speech-bubble::after {
+        content: "";
+        position: absolute;
+        right: -15px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 0;
+        height: 0;
+        border-left: 20px solid white;
+        border-top: 15px solid transparent;
+        border-bottom: 15px solid transparent;
+      }
+
+      .memory.right .speech-bubble::after {
+        content: "";
+        position: absolute;
+        left: -15px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 0;
+        height: 0;
+        border-right: 20px solid white;
+        border-top: 15px solid transparent;
+        border-bottom: 15px solid transparent;
+      }
+
+      .speech-text {
+        font-size: 1.15em;
+        line-height: 1.7;
+        color: #333;
+      }
+
+      .age-marker {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 12px 24px;
+        border-radius: 50px;
+        font-weight: bold;
+        font-size: 1.1em;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        z-index: 10;
+        white-space: nowrap;
+        border: 4px solid rgba(255, 255, 255, 0.5);
+      }
+
+      .center-icon {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 3em;
+        z-index: 5;
+        filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+      }
+
+      .edit-note {
+        background: rgba(255, 255, 255, 0.95);
+        border-left: 6px solid #ffc107;
+        padding: 25px;
+        margin-bottom: 50px;
+        border-radius: 15px;
+        color: #856404;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+      }
+
+      .edit-note strong {
+        font-size: 1.1em;
+      }
+
+      .footer {
+        text-align: center;
+        margin-top: 100px;
+        padding: 40px;
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 25px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+      }
+
+      .footer h3 {
+        color: #667eea;
+        font-size: 2em;
+        margin-bottom: 15px;
+      }
+
+      .footer p {
+        color: #666;
+        font-size: 1.1em;
+        line-height: 1.6;
+      }
+
+      /* Stars decoration */
+      .star {
+        position: fixed;
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 1.5em;
+        animation: twinkle 3s infinite ease-in-out;
+      }
+
+      @keyframes twinkle {
+        0%,
+        100% {
+          opacity: 0.3;
+        }
+        50% {
+          opacity: 1;
+        }
+      }
+
+      /* New Birthday Section Styles */
+      .birthday-hero {
+        text-align: center;
+        padding: 60px 20px;
+        margin-bottom: 50px;
+        background: rgba(255, 255, 255, 0.25);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-radius: 30px;
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        animation: popIn 1s cubic-bezier(0.34, 1.56, 0.64, 1);
+      }
+
+      .birthday-title {
+        font-size: 4.5em;
+        font-weight: 900;
+        background: linear-gradient(
+          to right,
+          #ff6b6b,
+          #feca57,
+          #48dbfb,
+          #ff9ff3,
+          #ff6b6b
+        );
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        margin-bottom: 10px;
+        animation: shine 3s linear infinite;
+        text-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      @keyframes shine {
+        to {
+          background-position: 200% center;
+        }
+      }
+
+      @keyframes popIn {
+        from {
+          opacity: 0;
+          transform: scale(0.8) translateY(-30px);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1) translateY(0);
+        }
+      }
+
+      .wishes-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+        margin-bottom: 60px;
+      }
+
+      .wish-card {
+        background: rgba(255, 255, 255, 0.95);
+        padding: 30px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+        transition:
+          transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+          box-shadow 0.4s,
+          opacity 0.5s ease,
+          transform 0.5s ease;
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      .wish-card.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .wish-card:hover {
+        transform: translateY(-10px) scale(1.03);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+      }
+
+      .wish-icon {
+        font-size: 3.5em;
+        margin-bottom: 15px;
+        display: inline-block;
+        animation: float 3s ease-in-out infinite;
+      }
+
+      .wish-text {
+        font-size: 1.1em;
+        color: #555;
+        line-height: 1.6;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+
+      /* Book Flip Styles */
+      .book-section {
+        min-height: 300vh;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 100px 20px;
+        margin-bottom: 100px;
+      }
+
+      .book-sticky-container {
+        position: sticky;
+        top: 20vh;
+        width: 100%;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      .book {
+        width: 900px;
+        height: 600px;
+        position: relative;
+        margin: 0 auto;
+        perspective: 2000px;
+        background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%);
+        border-radius: 10px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+        padding: 30px;
+      }
+
+      .page {
+        position: absolute;
+        width: 50%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        transform-origin: right center;
+        transform-style: preserve-3d;
+        transition: transform 0.6s cubic-bezier(0.645, 0.045, 0.355, 1);
+        border-radius: 5px 0 0 5px;
+      }
+
+      .page-front,
+      .page-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #fffef0 0%, #fefce8 100%);
+        border: 1px solid rgba(139, 69, 19, 0.2);
+        box-shadow: inset 0 0 30px rgba(255, 215, 0, 0.1);
+      }
+
+      .page-front {
+        border-radius: 5px 0 0 5px;
+      }
+
+      .page-back {
+        transform: rotateY(180deg);
+        border-radius: 0 5px 5px 0;
+        background: linear-gradient(135deg, #fefce8 0%, #fffef0 100%);
+      }
+
+      .page-content {
+        text-align: center;
+        padding: 40px;
+        max-width: 90%;
+      }
+
+      .page-content h3 {
+        font-size: 2em;
+        color: #8b4513;
+        margin-bottom: 20px;
+        font-family: Georgia, serif;
+      }
+
+      .scroll-hint {
+        text-align: center;
+        color: white;
+        font-size: 1.2em;
+        margin-top: 30px;
+        animation: pulse 2s infinite;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 0.6;
+        }
+        50% {
+          opacity: 1;
+        }
+      }
+
+      /* Full Screen Hero & Confetti */
+      #hero-section {
+        height: 100vh;
+        width: 100%;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+
+      #confetti {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      .hero-content {
+        z-index: 2;
+        text-align: center;
+        padding: 20px;
+      }
+
+      #hero-message {
+        font-size: 2em;
+        margin-top: 20px;
+        color: white;
+        text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+        transition: opacity 0.5s ease-in-out;
+      }
+
+      /* Video Player Section */
+      .video-section {
+        margin: 100px auto;
+        text-align: center;
+        max-width: 900px;
+        padding: 0 20px;
+      }
+
+      .video-frame-container {
+        position: relative;
+        padding: 40px;
+        background: linear-gradient(135deg, #fff 0%, #fff0f5 100%);
+        border-radius: 30px;
+        box-shadow:
+          0 20px 50px rgba(0, 0, 0, 0.15),
+          0 0 0 10px rgba(255, 255, 255, 0.5) inset;
+        border: 4px solid #ffb7b2;
+      }
+
+      .video-frame-container::before {
+        content: "🎂";
+        position: absolute;
+        top: -30px;
+        left: -20px;
+        font-size: 4em;
+        filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.2));
+        animation: bounce 3s infinite;
+      }
+
+      .video-frame-container::after {
+        content: "🎉";
+        position: absolute;
+        bottom: -30px;
+        right: -20px;
+        font-size: 4em;
+        filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.2));
+        animation: bounce 3s infinite 1.5s;
+      }
+
+      .video-wrapper {
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        border: 5px solid white;
+        position: relative;
+        background: #000;
+      }
+
+      video {
+        width: 100%;
+        display: block;
+      }
+
+      .video-title {
+        font-size: 2.5em;
+        margin-bottom: 25px;
+        background: linear-gradient(to right, #ff6b6b, #ff9ff3);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        font-weight: bold;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Photo Frame Section */
+      .photo-frame-section {
+        margin: 100px auto;
+        text-align: center;
+        max-width: 700px;
+        padding: 0 20px;
+      }
+
+      .photo-frame-title {
+        font-size: 2.5em;
+        margin-bottom: 30px;
+        background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        font-weight: bold;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+      }
+
+      .photo-frame {
+        background: linear-gradient(145deg, #fdfbfb, #ebedee);
+        border-radius: 25px;
+        padding: 25px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        display: inline-block;
+        position: relative;
+        border: 8px solid white;
+      }
+
+      .photo-frame::before,
+      .photo-frame::after {
+        content: "🌸";
+        position: absolute;
+        font-size: 2.5em;
+        opacity: 0.8;
+        filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.1));
+      }
+
+      .photo-frame::before {
+        top: -20px;
+        left: -20px;
+        transform: rotate(-15deg);
+      }
+
+      .photo-frame::after {
+        bottom: -20px;
+        right: -20px;
+        transform: rotate(15deg);
+      }
+
+      .photo-frame img {
+        width: 100%;
+        max-width: 600px;
+        display: block;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .photo-caption {
+        margin-top: 25px;
+        font-size: 1.1em;
+        color: #fff;
+        font-style: italic;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+      }
+
+      /* =================================== */
+      /* ========== Mobile Styles ========== */
+      /* =================================== */
+      @media (max-width: 768px) {
+        /* Hero Section */
+        #hero-section .birthday-title {
+          font-size: 2.8em !important; /* Overriding inline style */
+        }
+
+        #hero-message {
+          font-size: 1.2em;
+          padding: 0 10px;
+        }
+
+        /* General Header */
+        .header h1 {
+          font-size: 2.2em;
+        }
+
+        .header p {
+          font-size: 1.2em;
+        }
+
+        .container {
+          padding: 20px 15px;
+        }
+
+        /* Timeline */
+        .timeline {
+          padding: 30px 0;
+        }
+
+        .timeline-axis {
+          width: 4px;
+        }
+
+        .memory {
+          flex-direction: column !important;
+          margin-bottom: 60px;
+        }
+
+        .memory.left {
+          align-items: center;
+        }
+
+        .character-container {
+          width: 100%;
+          justify-content: center !important;
+          margin-bottom: 20px;
+          gap: 15px;
+        }
+
+        .speech-bubble {
+          max-width: 100%;
+          padding: 20px;
+        }
+
+        .speech-text {
+          font-size: 1.05em;
+        }
+
+        .memory.left .speech-bubble::after,
+        .memory.right .speech-bubble::after {
+          display: none;
+        }
+
+        .age-marker {
+          position: relative;
+          top: auto;
+          left: auto;
+          transform: none;
+          margin: 20px auto 0;
+          padding: 10px 20px;
+          font-size: 1em;
+        }
+
+        .center-icon {
+          position: relative;
+          top: auto;
+          left: auto;
+          transform: none;
+          margin: 15px auto 20px;
+          font-size: 2.5em;
+        }
+
+        /* Book Section */
+        .book-section {
+          min-height: 250vh;
+          padding: 50px 10px;
+          margin-bottom: 50px;
+        }
+
+        .book {
+          width: 90vw;
+          height: 60vh;
+          max-width: 400px;
+          padding: 15px;
+        }
+        .page-content {
+          padding: 15px;
+        }
+        .page-content h3 {
+          font-size: 1.3em;
+          margin-bottom: 10px;
+        }
+        .page-content > div:first-child {
+          /* Icon */
+          font-size: 3em !important;
+          margin-bottom: 15px !important;
+        }
+        .page-content p {
+          /* Message */
+          font-size: 0.95em !important;
+          line-height: 1.6 !important;
+        }
+        .page-content > div:last-child {
+          /* Page number */
+          margin-top: 20px !important;
+          font-size: 0.8em !important;
+        }
+
+        /* Photo & Video Sections */
+        .photo-frame-section,
+        .video-section {
+          margin: 60px auto;
+          padding: 0 15px;
+        }
+
+        .photo-frame-title,
+        .video-title {
+          font-size: 2em;
+        }
+
+        .photo-frame {
+          padding: 15px;
+        }
+
+        .video-frame-container {
+          padding: 20px;
+          border-width: 3px;
+        }
+
+        .video-frame-container::before {
+          font-size: 3em;
+          top: -20px;
+          left: -10px;
+        }
+
+        .video-frame-container::after {
+          font-size: 3em;
+          bottom: -20px;
+          right: -10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="star" style="top: 10%; left: 10%; animation-delay: 0s">⭐</div>
+    <div class="star" style="top: 20%; right: 15%; animation-delay: 1s">✨</div>
+    <div class="star" style="top: 70%; left: 20%; animation-delay: 2s">💫</div>
+    <div class="star" style="bottom: 15%; right: 10%; animation-delay: 1.5s">
+      ⭐
+    </div>
+
+    <div id="hero-section">
+      <canvas id="confetti"></canvas>
+      <div class="hero-content">
+        <h1 class="birthday-title" style="font-size: 5em; margin-bottom: 20px">
+          Happy Birthday Peruuuuu❤️
+        </h1>
+        <div id="hero-message"></div>
+      </div>
+      <div
+        class="scroll-hint"
+        style="position: absolute; bottom: 40px; z-index: 2"
+      >
+        ↓ Scroll to explore ↓
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- Book Section -->
+      <div class="book-section">
+        <div class="book-sticky-container">
+          <div class="book" id="birthdayBook">
+            <!-- Pages will be generated by JavaScript -->
+          </div>
+          <div class="scroll-hint">↓ Scroll to flip the pages ↓</div>
+        </div>
+      </div>
+
+      <div class="header">
+        <h1>🌱 Growing Up Together 🌳</h1>
+        <p>A Journey Through Time</p>
+      </div>
+
+      <div class="edit-note">
+        <!-- <strong>✏️ Customization Guide:</strong> Open this HTML file in any text
+        editor and find the <code>conversations</code> array in the JavaScript
+        section. Each conversation has an age, characters, and dialogue. Modify
+        these to tell your own story of friendship through the years! -->
+        Although I didn’t get the chance to grow up alongside my dearest little
+        human, I offer you this imagined growing-up story of little Peruuu and
+        Suvieee, how their childhood might have unfolded, had they been
+        fortunate enough to meet back then.
+      </div>
+
+      <div class="timeline" id="timeline"></div>
+
+      <!-- Photo Frame Section -->
+      <div class="photo-frame-section">
+        <h2 class="photo-frame-title">My most beautiful imagination ❤️</h2>
+        <div class="photo-frame">
+          <!-- Replace 'cherished_photo.jpg' with your actual photo file name -->
+          <img src="photo.png" alt="A cherished moment with Peruuu" />
+        </div>
+        <p class="photo-caption">
+          A beautiful moment from Suvieee's imagination❤️
+        </p>
+      </div>
+
+      <div class="video-section">
+        <div class="video-frame-container">
+          <h2 class="video-title">A Special Wish For My Dearest Human❤️</h2>
+          <div class="video-wrapper">
+            <!-- Replace 'birthday_video.mp4' with your actual video file name -->
+            <video controls>
+              <source src="video.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="footer">
+        <h3>🌟 A Friendship That Lasts Forever 🌟</h3>
+        <p>Some bonds grow stronger with every passing year.</p>
+      </div> -->
+    </div>
+
+    <script>
+      const conversations = [
+        {
+          age: "Age 5",
+          icon: "🎈",
+          boy: {
+            avatar: "👶",
+            name: "Suvieee",
+            text: "Peruuu khelna jaam!",
+          },
+          girl: {
+            avatar: "👶",
+            name: "Peruuu",
+            text: "Naii najane aaja ta (with her cutieee little grumpy expression)",
+          },
+        },
+        {
+          age: "Age 5",
+          icon: "🎈",
+          boy: {
+            avatar: "👶",
+            name: "Suvieee",
+            text: "Bhaneko ta kaillai mandaina kkkk",
+          },
+          girl: {
+            avatar: "👶",
+            name: "Peruuu",
+            text: "Jiskako kkk aalu, jaam hida",
+          },
+        },
+        {
+          age: "Age 8",
+          icon: "📚",
+          boy: {
+            avatar: "👦",
+            name: "Suvieee",
+            text: "Oeeee homework sakyau social ko?? Bholi sir le copy check garne re (Cecece)",
+          },
+          girl: {
+            avatar: "👧",
+            name: "Peruuu",
+            text: "Maile pani garexaina ni (cecece), sangai garam laa",
+          },
+        },
+        {
+          age: "Age 12",
+          icon: "📸",
+          boy: {
+            avatar: "👦",
+            name: "Suvieee",
+            text: "Bholi picnic ma ekdamaiii dherai ramailo garnu parxa laa, dheraii photo khichne laa",
+          },
+          girl: {
+            avatar: "👧",
+            name: "Peruuu",
+            text: "Husssss, ekdamai dheraii happy happy memories banaune laa",
+          },
+        },
+        {
+          age: "Age 16",
+          icon: "😕",
+          boy: {
+            avatar: "🧑",
+            name: "Suvieee",
+            text: "SEE pani sakkiyo (cecece), aaba kaha padne?? (cecece)",
+          },
+          girl: {
+            avatar: "👧",
+            name: "Peruuu",
+            text: "Jaha pade pani sangai padne honi aalu, aanta katai jane haina nii tyaa",
+          },
+        },
+        {
+          age: "Age 16",
+          icon: "😕",
+          boy: {
+            avatar: "🧑",
+            name: "Suvieee",
+            text: "Suvieeee laii gaali garyooo(cecece)",
+          },
+          girl: {
+            avatar: "👧",
+            name: "Peruuu",
+            text: "Aajai natak garxa aalu manxe (lelele)",
+          },
+        },
+        {
+          age: "Age 18",
+          icon: "🎓",
+          boy: {
+            avatar: "🧑",
+            name: "Suvieee",
+            text: "Aaba ta +2 pani sakkiyo, aaba k garne socherai dar lagyo?? (cecece)",
+          },
+          girl: {
+            avatar: "👩",
+            name: "Peruuu",
+            text: "Bachelors ma k garne hola (cecece)",
+          },
+        },
+        {
+          age: "Age 23",
+          icon: "❤️",
+          boy: {
+            avatar: "👨",
+            name: "Suvieee",
+            text: "Thank you peruuu for being by my side all these years. I am super grateful that I got you my dearest human❤️",
+          },
+          girl: {
+            avatar: "👩",
+            name: "Peruuu",
+            text: "Awwwww, thank you suvieeee❤️",
+          },
+        },
+      ];
+
+      function createTimeline() {
+        const timeline = document.getElementById("timeline");
+        const axis = document.createElement("div");
+        axis.className = "timeline-axis";
+        timeline.appendChild(axis);
+
+        conversations.forEach((conv, index) => {
+          // Age marker
+          const ageMarker = document.createElement("div");
+          ageMarker.className = "age-marker";
+          ageMarker.textContent = conv.age;
+          ageMarker.style.top = "0";
+
+          // Center icon
+          const centerIcon = document.createElement("div");
+          centerIcon.className = "center-icon";
+          centerIcon.textContent = conv.icon;
+          centerIcon.style.top = "60px";
+
+          // Boy's message (left side)
+          const boyMemory = document.createElement("div");
+          boyMemory.className = "memory left";
+          boyMemory.style.marginTop = index === 0 ? "0" : "";
+
+          const boyContainer = document.createElement("div");
+          boyContainer.className = "character-container";
+
+          const boyChar = document.createElement("div");
+          boyChar.className = "character";
+          boyChar.innerHTML = `
+                    <div class="character-avatar">${conv.boy.avatar}</div>
+                    <div class="character-name">${conv.boy.name}</div>
+                `;
+
+          const boyBubble = document.createElement("div");
+          boyBubble.className = "speech-bubble";
+          boyBubble.innerHTML = `<div class="speech-text">${conv.boy.text}</div>`;
+
+          boyContainer.appendChild(boyBubble);
+          boyContainer.appendChild(boyChar);
+          boyMemory.appendChild(boyContainer);
+          boyMemory.appendChild(ageMarker);
+          boyMemory.appendChild(centerIcon);
+
+          // Girl's message (right side)
+          const girlMemory = document.createElement("div");
+          girlMemory.className = "memory right";
+
+          const girlContainer = document.createElement("div");
+          girlContainer.className = "character-container";
+
+          const girlChar = document.createElement("div");
+          girlChar.className = "character";
+          girlChar.innerHTML = `
+                    <div class="character-avatar">${conv.girl.avatar}</div>
+                    <div class="character-name">${conv.girl.name}</div>
+                `;
+
+          const girlBubble = document.createElement("div");
+          girlBubble.className = "speech-bubble";
+          girlBubble.innerHTML = `<div class="speech-text">${conv.girl.text}</div>`;
+
+          girlContainer.appendChild(girlChar);
+          girlContainer.appendChild(girlBubble);
+          girlMemory.appendChild(girlContainer);
+
+          timeline.appendChild(boyMemory);
+          timeline.appendChild(girlMemory);
+        });
+      }
+
+      createTimeline();
+
+      // --- BOOK FLIP LOGIC ---
+
+      // CUSTOMIZE YOUR WISHES HERE
+      const bookWishes = [
+        {
+          title: "Happy 23rd Birthday Peruuu 🌸",
+          message:
+            "Happy 23rd Birthday Peruuu! Wishing you a day as beautiful, warm, and special as you are. You truly deserve all the love and happiness in the world.",
+          icon: "🎂",
+        },
+        {
+          title: "Two Beautiful Years",
+          message:
+            "It’s been almost two beautiful years of our friendship, and honestly, they’ve been the most amazing time of my life. Your presence and constant support helped me through every difficult phase and moment of sadness.",
+          icon: "💖",
+        },
+        {
+          title: "Always Grateful",
+          message:
+            "Thank you for always listening to me, for standing by me at my lowest, and for being part of all the happy celebrations too. I’ll forever be grateful for you.",
+          icon: "🤍",
+        },
+        {
+          title: "More Than a Friend",
+          message:
+            "What started as a simple conversation turned into the most precious bond I’ve ever had. You’re not just a friend to me, you’re family and you always will be.",
+          icon: "🌸",
+        },
+        {
+          title: "From the Heart",
+          message:
+            "I truly mean it from the bottom of my heart when I say this, I can never thank you enough for everything you’ve given me, and I’m incredibly lucky to have you in my life.",
+          icon: "✨",
+        },
+        {
+          title: "Birthday Blessings",
+          message:
+            "On your special day, I pray that all your dreams come true. May everything you’ve manifested turn into reality, and may the universe give you the very best it has to offer.",
+          icon: "🤞🏻✨",
+        },
+      ];
+
+      const bookContainer = document.getElementById("birthdayBook");
+
+      // Generate Pages
+      bookWishes.forEach((wish, index) => {
+        const page = document.createElement("div");
+        page.className = "page";
+        page.style.zIndex = bookWishes.length - index; // Stack order
+
+        page.innerHTML = `
+          <div class="page-front">
+            <div class="page-content">
+              <div style="font-size: 4em; margin-bottom: 20px;">${wish.icon}</div>
+              <h3>${wish.title}</h3>
+              <p style="font-size: 1.1em; color: #555; line-height: 1.7;">${wish.message}</p>
+              <div style="margin-top: 30px; font-size: 0.9em; color: #aaa;">Page ${index + 1} of ${bookWishes.length}</div>
+            </div>
+          </div>
+          <div class="page-back">
+            <div style="opacity: 0.05; font-size: 10em; color: #d4a574;">📖</div>
+          </div>
+        `;
+        bookContainer.appendChild(page);
+      });
+
+      // Scroll Handler
+      window.addEventListener("scroll", () => {
+        const section = document.querySelector(".book-section");
+        const pages = document.querySelectorAll(".page");
+
+        const rect = section.getBoundingClientRect();
+        const sectionTop = rect.top + window.scrollY;
+        const sectionHeight = section.offsetHeight;
+        const scrollY = window.scrollY;
+        const windowHeight = window.innerHeight;
+
+        // Calculate progress (0 to 1) through the book section
+        let progress = (scrollY - sectionTop) / (sectionHeight - windowHeight);
+
+        if (progress < 0) progress = 0;
+        if (progress > 1) progress = 1;
+
+        const totalFlips = pages.length - 1;
+
+        pages.forEach((page, index) => {
+          if (index >= totalFlips) return; // Don't flip the last page
+
+          const pageStart = index * (1 / totalFlips);
+          const pageEnd = (index + 1) * (1 / totalFlips);
+
+          let pageProgress = (progress - pageStart) / (pageEnd - pageStart);
+          if (pageProgress < 0) pageProgress = 0;
+          if (pageProgress > 1) pageProgress = 1;
+
+          const rotation = pageProgress * -180;
+          page.style.transform = `rotateY(${rotation}deg)`;
+
+          // Adjust z-index for correct layering when flipped
+          if (pageProgress > 0.5) {
+            page.style.zIndex = index;
+          } else {
+            page.style.zIndex = bookWishes.length - index;
+          }
+        });
+      });
+
+      // --- CONFETTI & HERO MESSAGES ---
+
+      // Confetti
+      const canvas = document.getElementById("confetti");
+      const ctx = canvas.getContext("2d");
+      let width = window.innerWidth;
+      let height = window.innerHeight;
+      canvas.width = width;
+      canvas.height = height;
+
+      const particles = [];
+      const colors = ["#ff6b6b", "#feca57", "#48dbfb", "#ff9ff3", "#54a0ff"];
+
+      function createParticle() {
+        return {
+          x: Math.random() * width,
+          y: Math.random() * height - height,
+          size: Math.random() * 10 + 5,
+          speed: Math.random() * 3 + 2,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          rotation: Math.random() * 360,
+          rotationSpeed: (Math.random() - 0.5) * 4,
+        };
+      }
+
+      for (let i = 0; i < 150; i++) particles.push(createParticle());
+
+      function animateConfetti() {
+        ctx.clearRect(0, 0, width, height);
+        particles.forEach((p) => {
+          p.y += p.speed;
+          p.rotation += p.rotationSpeed;
+          if (p.y > height) {
+            p.y = -p.size;
+            p.x = Math.random() * width;
+          }
+
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate((p.rotation * Math.PI) / 180);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size);
+          ctx.restore();
+        });
+        requestAnimationFrame(animateConfetti);
+      }
+      animateConfetti();
+
+      window.addEventListener("resize", () => {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width;
+        canvas.height = height;
+      });
+
+      // Hero Messages
+      const heroMessages = [
+        "You are my favourite human, the person whose presence means so much for me",
+        "You bring so much warmth into my life my dear human",
+        "I wish this year wraps you in love, laughter, and beautiful surprises.",
+        "Happy birthday to the one who means more to me than words can ever say 💕",
+      ];
+
+      let msgIndex = 0;
+      const msgEl = document.getElementById("hero-message");
+
+      function rotateMessage() {
+        msgEl.style.opacity = 0;
+        setTimeout(() => {
+          msgEl.textContent = heroMessages[msgIndex];
+          msgEl.style.opacity = 1;
+          msgIndex = (msgIndex + 1) % heroMessages.length;
+        }, 500);
+      }
+
+      setInterval(rotateMessage, 3000);
+      rotateMessage();
+    </script>
+  </body>
+</html>
