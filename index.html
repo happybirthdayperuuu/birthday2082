@@ -604,11 +604,19 @@
         border: 5px solid white;
         position: relative;
         background: #000;
+        padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+        height: 0;
+        width: 100%;
       }
 
-      video {
+      .video-wrapper iframe,
+      .video-wrapper video {
+        position: absolute;
+        top: 0;
+        left: 0;
         width: 100%;
-        display: block;
+        height: 100%;
+        border: 0;
       }
 
       .video-title {
@@ -919,8 +927,6 @@
             </video> -->
             <iframe
               src="https://drive.google.com/file/d/1UmCENc_HcV45w_LRDad2wwZQawesSNnt/preview"
-              width="640"
-              height="360"
               allow="autoplay"
               allowfullscreen
             >
